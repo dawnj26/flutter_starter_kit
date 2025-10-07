@@ -19,7 +19,8 @@ jobs:
   build:
     uses: ./.github/workflows/build.yaml
     with:
-      flutter_channel: "3.35.x"
+      flutter_channel: stable
+      flutter_version: 3.35.x
       setup: melos run generate
 
   spell-check:
